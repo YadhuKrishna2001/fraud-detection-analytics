@@ -1,5 +1,7 @@
 # Credit Card Fraud Detection — Analytics Case Study
 
+URL:🔗 **[View the live interactive dashboard](https://yadhukrishna2001.github.io/fraud-detection-analytics/dashboard.html)**
+
 End-to-end fraud detection pipeline built on 284,807 real anonymized card transactions
 (Kaggle / ULB Machine Learning Group dataset), covering SQL exploration, class-imbalance-aware
 ML modeling, and a decision-ready dashboard.
