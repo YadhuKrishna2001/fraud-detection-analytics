@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Dataset (98MB — GitHub blocks files over 100MB, and raw data shouldn't be committed anyway)
+creditcard.csv
+
+# Generated database (rebuild locally with build_database.py)
+fraud.db
+
+# Python cache
+__pycache__/
+*.pyc
